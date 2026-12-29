@@ -1,0 +1,31 @@
+Hinweise zu SecondBrain-Skripte
+===============================
+
+Haftung
+-------
+Diese Software wird privat, unentgeltlich und ohne Gewinnerzielungsabsicht
+bereitgestellt. Eine bestimmte Funktion, Fehlerfreiheit oder Eignung wird nicht
+zugesichert. Bitte vor der Nutzung eine Datensicherung anlegen und die Skripte
+zuerst in einem neuen, leeren Vault ausprobieren.
+
+Die Haftung für leichte Fahrlässigkeit ist ausgeschlossen, soweit gesetzlich
+zulässig. Unberührt bleibt die Haftung für Vorsatz, grobe Fahrlässigkeit,
+arglistig verschwiegene Mängel, Schäden an Leben, Körper oder Gesundheit sowie
+nach zwingendem Recht, insbesondere dem Produkthaftungsgesetz.
+
+Bekannte Grenzen
+----------------
+- Getestet auf einem Windows-11-Rechner, auf dem die Programme schon vorhanden
+  waren. Ein frisch installiertes Windows wurde noch nicht getestet.
+- Mit einem Cloud-Modell geht alles, was der Agent liest, an dessen Anbieter.
+
+Fremde Software
+---------------
+Das Paket enthält keine fremden Bibliotheken. Diese Pakete sind freiwillig,
+werden getrennt installiert und stehen unter eigenen Lizenzen:
+
+- PyMuPDF (Text aus PDF-Dateien): AGPL-3.0 oder kommerzielle Lizenz von Artifex.
+  Wer die Skripte zusammen mit PyMuPDF weitergibt, muss deren Bedingungen
+  beachten.
+- python-docx, python-pptx, openpyxl (Text aus Office-Dateien): MIT
+- pywin32 (nur für den Word- und PDF-Export): eigene freie Lizenz (PSF)
