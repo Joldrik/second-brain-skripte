@@ -1,0 +1,5 @@
+@echo off
+rem Nach run_weekly.cmd kopieren und Platzhalter ersetzen:
+rem   <PYTHON> = voller Pfad zu python.exe
+rem   <VAULT>  = voller Pfad zum Vault
+"<PYTHON>" -X utf8 "<VAULT>\Tools\vault_runner.py" --vault "<VAULT>" --job weekly
